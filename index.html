@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Opt-in-Seite mit Gamma bauen — Schritt für Schritt</title>
+<style>
+  :root{
+    --creme:#F6EFE3; --creme2:#EFE6D6; --plum:#463153; --plum-soft:#5d456c;
+    --clay:#C06A45; --ink:#3a2f2a; --line:#e2d6c2;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--creme);color:var(--ink);
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.6}
+  h1,h2,.serif{font-family:Georgia,'Times New Roman',serif}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  header{text-align:center;padding:54px 20px 28px}
+  .kicker{display:inline-block;background:var(--plum);color:var(--creme);
+    font-size:12px;letter-spacing:2px;text-transform:uppercase;
+    padding:6px 16px;border-radius:20px;margin-bottom:20px}
+  h1{color:var(--plum);font-size:clamp(28px,5vw,46px);line-height:1.15;margin:0 0 14px;font-weight:700}
+  .sub{font-size:clamp(16px,2.4vw,19px);color:var(--plum-soft);max-width:640px;margin:0 auto}
+  .rule{max-width:60px;height:2px;background:var(--clay);margin:26px auto 0;border:0}
+  .embed-card{background:#fff;border:1px solid var(--line);border-radius:16px;
+    padding:14px;margin:14px auto 40px;box-shadow:0 8px 30px rgba(70,49,83,.08)}
+  .embed-label{font-size:14px;color:var(--plum-soft);margin:4px 6px 12px;display:flex;align-items:center;gap:8px}
+  .embed-label b{color:var(--plum)}
+  iframe{width:100%;min-height:720px;border:0;border-radius:10px;display:block}
+  .checklist{background:var(--creme2);border-radius:16px;padding:30px 28px;margin:0 auto 50px;border:1px solid var(--line)}
+  .checklist h2{color:var(--plum);margin:0 0 18px;font-size:24px}
+  .checklist ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+  .checklist li{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+  .checklist li::before{content:"✓";color:var(--clay);font-weight:700;flex:0 0 auto;
+    background:#fff;width:24px;height:24px;border-radius:50%;display:flex;
+    align-items:center;justify-content:center;border:1px solid var(--line);font-size:14px}
+  footer{text-align:center;padding:30px 20px 60px;color:var(--plum-soft);font-size:14px}
+  footer .sig{font-family:Georgia,serif;font-style:italic;color:var(--plum);font-size:17px}
+</style>
+</head>
+<body>
+  <header>
+    <span class="kicker">Unstoppable KI · Schritt für Schritt</span>
+    <h1>Deine Opt-in-Seite mit Gamma bauen</h1>
+    <p class="sub">Die echte Klick-für-Klick-Anleitung mit Screenshots. Folge einfach den Schritten — kein Technik-Vorwissen nötig.</p>
+    <hr class="rule">
+  </header>
+
+  <div class="wrap">
+    <div class="embed-card">
+      <div class="embed-label">📸 <b>Klick dich durch:</b> Scroll im Fenster Schritt für Schritt mit den echten Screenshots.</div>
+      <iframe src="https://scribehow.com/embed/Creating_a_Landing_Page_Using_Gamma__YatfVkTIQ1qUvlm2PRzesg?as=scrollable" allow="fullscreen" loading="lazy" title="Landing Page mit Gamma erstellen – Scribe-Anleitung"></iframe>
+    </div>
+
+    <div class="checklist">
+      <h2>Dein Fertig-Check</h2>
+      <ul>
+        <li>Eine Seite, ein Ziel, kein Menü</li>
+        <li>Headline = das Ergebnis, nicht der PDF-Titel</li>
+        <li>Cover-Bild deines Freebies sichtbar</li>
+        <li>Button knallt &amp; nennt den Nutzen (nicht „Absenden")</li>
+        <li>Button verlinkt auf dein MailerLite-Formular (Gruppe + Double-Opt-in)</li>
+        <li>Handy-Check bestanden: Headline + Button ohne Scrollen sichtbar</li>
+        <li>Seite veröffentlicht, Link in deiner Bio</li>
+        <li>MailerLite-Automation liefert das Freebie automatisch aus</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    <p class="sig">Nicht das perfekte. Das fertige.</p>
+    <p>Bleib schön einzig. Nicht artig.</p>
+  </footer>
+</body>
+</html>
